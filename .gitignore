@@ -1,0 +1,17 @@
+# Java
+backend/target/
+*.class
+
+# Node
+frontend/node_modules/
+frontend/build/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+# Sensitive / env
+backend/src/main/resources/application.properties

@@ -1,0 +1,1 @@
+Frontend for Student Management System. Run:\nnpm install\nnpm start\n
